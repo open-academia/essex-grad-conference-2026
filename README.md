@@ -18,7 +18,8 @@ Enquiries: g.vagni@essex.ac.uk
 | 10:00–11:15 | **Session 1:** Governance, Development and the Environment |
 | 11:15–12:30 | **Session 2:** Migration, Families and Belonging |
 | 12:30–13:30 | Lunch |
-| 13:30–14:45 | **Session 3:** Youth, Harm and Justice |
+| 13:30–14:25 | **Session 3:** Youth, Harm and Justice |
+| 14:25–14:45 | Coffee break |
 | 14:45–15:40 | **Session 4:** Culture, Media and Identity |
 | 15:45–16:45 | **Keynote:** Professor Neli Demireva |
 | 16:45–17:30 | Informal reception and refreshments |
@@ -43,13 +44,12 @@ Each presentation is 15 minutes plus 5 minutes for questions, and each session e
 - **11:55 Afia Khanom**: Causes and Experiences of Divorce Among Men and Women in Dhaka: A Qualitative Study
 - *12:15 General discussion*
 
-### Session 3: Youth, Harm and Justice (13:30–14:45)
+### Session 3: Youth, Harm and Justice (13:30–14:25)
 *Chair: Katerina Hadjimatheou*
 
 - **13:30 Oyinkansola Osasona**: Adolescent Intimate Relationships: Exploring Abuse, Disclosure and Help Seeking Behaviours
-- **13:50 Tanya Leighton**: Normalised Structural Trauma Exposure (NSTE): Rethinking How We Understand Trauma, Inequality and Youth Justice
-- **14:10 Elise Roberts**: A Pictogram Is Worth a Thousand Words: Emoji and Far Right Radicalisation
-- *14:30 General discussion*
+- **13:50 Elise Roberts**: A Pictogram Is Worth a Thousand Words: Emoji and Far Right Radicalisation
+- *14:10 General discussion*
 
 ### Session 4: Culture, Media and Identity (14:45–15:40)
 *Chair: Maitrayee Deka*
